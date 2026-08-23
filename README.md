@@ -1,16 +1,14 @@
 # cyberpunk2077modthrough
 
-
-#Mod_Priority,#Mod_Status,#Mod_Name,#Mod_Nexus_URL
-"0000","+","RED4ext","https://www.nexusmods.com/cyberpunk2077/mods/2380"
-"0001","+","RedData","https://www.nexusmods.com/cyberpunk2077/mods/14139"
-"0002","+","redscript","https://www.nexusmods.com/cyberpunk2077/mods/1511"
-"0003","+","ArchiveXL","https://www.nexusmods.com/cyberpunk2077/mods/4198"
-"0004","+","TweakXL","https://www.nexusmods.com/cyberpunk2077/mods/4197"
-"0005","+","VendorsXL","https://www.nexusmods.com/cyberpunk2077/mods/19679"
-"0006","+","Codeware","https://www.nexusmods.com/cyberpunk2077/mods/7780"
-"0007","+","Audioware","https://www.nexusmods.com/cyberpunk2077/mods/12001"
-"0008","+","CET 1.37.1 - Scripting fixes","https://www.nexusmods.com/cyberpunk2077/mods/107"
+- RED4ext","https://www.nexusmods.com/cyberpunk2077/mods/2380"
+- RedData","https://www.nexusmods.com/cyberpunk2077/mods/14139"
+- redscript","https://www.nexusmods.com/cyberpunk2077/mods/1511"
+- ArchiveXL","https://www.nexusmods.com/cyberpunk2077/mods/4198"
+- TweakXL","https://www.nexusmods.com/cyberpunk2077/mods/4197"
+- VendorsXL","https://www.nexusmods.com/cyberpunk2077/mods/19679"
+- "Codeware","https://www.nexusmods.com/cyberpunk2077/mods/7780"
+- "Audioware","https://www.nexusmods.com/cyberpunk2077/mods/12001"
+- "CET 1.37.1 - Scripting fixes","https://www.nexusmods.com/cyberpunk2077/mods/107"
 "0009","+","BrowserExtensionFramework","https://www.nexusmods.com/cyberpunk2077/mods/10038"
 "0010","+","Native Interactions Framework 1.05b","https://www.nexusmods.com/cyberpunk2077/mods/21422"
 "0011","+","Native Settings UI 1.96","https://www.nexusmods.com/cyberpunk2077/mods/3518"
